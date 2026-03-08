@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Aniversario - Kevin y Liz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Sora:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="locked">
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <section id="gate" class="gate">
+      <div id="gateCard" class="gate-card">
+        <p class="eyebrow">Login privado de aniversario</p>
+        <h1>Acceso de Kevin y Liz</h1>
+        <p class="gate-text">
+          Ingresa la fecha en la que te pedi que fueras mi novia para desbloquear nuestra pagina.
+        </p>
+
+        <form id="dateForm" class="date-form">
+          <label for="anniversaryDate">Fecha de inicio</label>
+          <input id="anniversaryDate" name="anniversaryDate" type="date" required />
+          <button type="submit">Iniciar sesion</button>
+        </form>
+        <p class="login-hint">Pista: fue en marzo de 2025.</p>
+
+        <p id="gateMessage" class="gate-message" aria-live="polite"></p>
+      </div>
+      <div id="wrongBurst" class="wrong-burst" aria-hidden="true"></div>
+    </section>
+
+    <main id="mainContent" class="main-content" hidden>
+      <section class="hero panel" data-reveal>
+        <p class="eyebrow">Aniversario Kevin y Liz</p>
+        <h2>Feliz aniversario, mi amor</h2>
+        <p class="hero-text">
+          Gracias por este ano lleno de amor. Eres mi todo, mi paz y mi lugar favorito.
+        </p>
+        <p class="hero-main-quote">Eres mi todo. Te amo hoy, manana y siempre.</p>
+
+        <div class="time-grid" aria-label="Tiempo juntos">
+          <article>
+            <p id="daysTogether" class="time-value">0</p>
+            <p class="time-label">dias</p>
+          </article>
+          <article>
+            <p id="hoursTogether" class="time-value">0</p>
+            <p class="time-label">horas</p>
+          </article>
+          <article>
+            <p id="minutesTogether" class="time-value">0</p>
+            <p class="time-label">minutos</p>
+          </article>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button-link" href="#recap">Ver recapitulacion</a>
+          <a class="button-link" href="#videos">Ver videos</a>
+          <a class="button-link" href="#fotos">Ver fotos</a>
+        </div>
+      </section>
+
+      <section id="recap" class="panel" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">Nuestro ano juntos</p>
+          <h2>Recapitulacion de este ano</h2>
+        </div>
+        <p class="section-text">
+          Cada mes contigo me recuerda que elegirte fue la decision mas bonita de mi vida.
+        </p>
+        <div id="recapGrid" class="recap-grid"></div>
+      </section>
+
+      <section id="videos" class="panel" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">Recuerdos en movimiento</p>
+          <h2>Nuestros videos</h2>
+        </div>
+        <div id="videoGrid" class="video-grid"></div>
+      </section>
+
+      <section id="fotos" class="panel" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">Momentos eternos</p>
+          <h2>Nuestra galeria de fotos</h2>
+        </div>
+        <div id="photoGrid" class="photo-grid"></div>
+      </section>
+
+      <footer class="footer" data-reveal>
+        <p>Feliz aniversario mi amor. Aniversario Kevin y Liz.</p>
+      </footer>
+    </main>
+
+    <div id="lightbox" class="lightbox" hidden>
+      <button id="closeLightbox" class="lightbox-close" type="button" aria-label="Cerrar">
+        x
+      </button>
+      <button id="prevPhoto" class="lightbox-nav left" type="button" aria-label="Foto anterior">
+        <
+      </button>
+      <figure class="lightbox-frame">
+        <img id="lightboxImage" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button id="nextPhoto" class="lightbox-nav right" type="button" aria-label="Siguiente foto">
+        >
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
