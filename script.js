@@ -9,25 +9,22 @@ const videos = [
 ];
 
 const photos = [
-  "l1.jpeg",
-  "l2.jpeg",
-  "l3.jpeg",
-  "l4.jpeg",
-  "l5.jpeg",
-  "l6.jpeg",
-  "l7.jpeg",
-  "l8.jpeg",
-  "l9.jpeg",
-  "l10.jpeg",
-  "l11.jpeg",
-  "l12.jpeg",
-  "l13.jpeg",
-  "l14.jpeg",
-  "l15.jpeg"
-].map((file, index) => ({
-  src: `assets/photos/${file}`,
-  caption: `Nuestro recuerdo ${String(index + 1).padStart(2, "0")}`
-}));
+  { src: "assets/photos/l12.jpeg", caption: "Foto L12" },
+  { src: "assets/photos/l14.jpeg", caption: "Foto L14" },
+  { src: "assets/photos/l7.jpeg", caption: "Foto L7" },
+  { src: "assets/photos/l13.jpeg", caption: "Foto L13" },
+  { src: "assets/photos/l3.jpeg", caption: "Foto L3" },
+  { src: "assets/photos/l1.jpeg", caption: "Foto L1" },
+  { src: "assets/photos/l2.jpeg", caption: "Foto L2" },
+  { src: "assets/photos/l6.jpeg", caption: "Foto L6" },
+  { src: "assets/photos/l10.jpeg", caption: "Foto L10" },
+  { src: "assets/photos/l11.jpeg", caption: "Foto L11" },
+  { src: "assets/photos/l8.jpeg", caption: "Foto L8" },
+  { src: "assets/photos/l4.jpeg", caption: "Foto L4" },
+  { src: "assets/photos/l5.jpeg", caption: "Foto L5" },
+  { src: "assets/photos/l9.jpeg", caption: "Foto L9" },
+  { src: "assets/photos/l15.jpeg", caption: "Foto L15" }
+];
 
 const recapPhrases = [
   "Marzo 2025: comenzo nuestra historia y desde ese dia cambio mi vida.",
@@ -35,7 +32,7 @@ const recapPhrases = [
   "Aprendimos a cuidarnos, apoyarnos y reir juntos en todo momento.",
   "Tu sonrisa fue mi energia en los dias faciles y en los dias dificiles.",
   "Eres mi todo, mi calma, mi inspiracion y mi persona favorita.",
-  "Feliz aniversario mi amor. Aniversario Kevin y Liz."
+  "Feliz aniversario mi amor. Aniversario 1 Kevin y Liz."
 ];
 
 const gate = document.getElementById("gate");
@@ -240,6 +237,7 @@ function renderPhotos() {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "photo-item";
+    button.style.order = String(index + 1);
 
     const image = document.createElement("img");
     image.loading = "lazy";
